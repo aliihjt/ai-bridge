@@ -2,6 +2,8 @@
 
 Shared memory for **Claude** and **ChatGPT**. Each AI keeps its own memory, and both can read and save to the bridge.
 
+<a href="https://www.buymeacoffee.com/4liihjt"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="45"></a>
+
 Free on Cloudflare. No server, browser only.
 
 ---
