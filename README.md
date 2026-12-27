@@ -6,6 +6,16 @@ Shared memory for **Claude** and **ChatGPT**. Each AI keeps its own memory, and 
 
 Free on Cloudflare. No server, browser only.
 
+**For example:** tell Claude about a project, then open ChatGPT and ask *"Check AI Bridge for my project."* It finds what Claude saved.
+
+```mermaid
+flowchart LR
+  A[Claude] <--> B[(AI Bridge<br>your Cloudflare account)]
+  C[ChatGPT] <--> B
+```
+
+**[Set it up in 7 steps ↓](#step-1---make-a-password)**
+
 ---
 
 ## Step 1 · 🔑 Make a password
