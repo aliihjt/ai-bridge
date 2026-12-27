@@ -19,8 +19,8 @@ flowchart LR
 ---
 
 ## Step 1 · 🔑 Make a password
-Make a random password: 32+ letters and numbers, no symbols.
-Example: `k8Rt2mQx9vLp4Zs7Nw1Yh6Jd3Fb5Gc0A`
+Make your own random password: 32+ letters and numbers, no symbols. A password manager can make one for you.
+Never use a password you saw in a guide.
 This is your **secret**. Save it somewhere.
 
 ## Step 2 · 🗄️ Make the database
@@ -52,10 +52,10 @@ Go back to your Worker and open the **Settings** tab.
 
 ## Step 5 · 🧩 Build your link
 On your Worker's page you'll see an address like:
-`https://ai-bridge.alireza.workers.dev`
+`https://ai-bridge.YOUR-NAME.workers.dev`
 
 Add `/mcp/` + your password to the end:
-`https://ai-bridge.alireza.workers.dev/mcp/k8Rt2mQx9vLp4Zs7Nw1Yh6Jd3Fb5Gc0A`
+`https://ai-bridge.YOUR-NAME.workers.dev/mcp/YOUR-PASSWORD`
 
 That's **your link**. 🔒 Keep it private.
 
@@ -106,13 +106,18 @@ Already set up before files and auto-share were added? Do this once:
 
 ## Optional · 📥 Add old chats
 Open your link with `/import/` instead of `/mcp/`:
-`https://ai-bridge.alireza.workers.dev/import/k8Rt2mQx9vLp4Zs7Nw1Yh6Jd3Fb5Gc0A`
+`https://ai-bridge.YOUR-NAME.workers.dev/import/YOUR-PASSWORD`
 
 Upload `conversations.json` from your ChatGPT or Claude data export, or paste your memories, then click **Upload**.
 
 ## How to use 💬
 - "Check AI Bridge for what ChatGPT knows about me"
 - "Save this to AI Bridge"
+
+## Change your password 🔑
+Do this if someone may have seen your link. Your saved data stays.
+1. Worker → **Settings** → **Variables and Secrets** → edit `BRIDGE_SECRET` → put in a new password → **Deploy**. The old link stops working.
+2. In Claude and ChatGPT, remove **AI Bridge** and add it again with the new link (**Step 6**).
 
 ## Good to know
 - 🌍 You may need a VPN to open Cloudflare. Claude and ChatGPT connect without one.
